@@ -56,17 +56,17 @@
 ## 📊 GitHub Stats
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xravindrax&theme=tokyonight" alt="GitHub Stats" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xravindrax&theme=tokyonight" alt="Repos Per Language" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xravindrax&theme=dracula" alt="GitHub Stats" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=xravindrax&theme=dracula" alt="Repos Per Language" />
 </div>
 
 <div align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=xravindrax&theme=tokyonight&utcOffset=5.5" alt="Productive Time (India, UTC+5:30)" />
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xravindrax&theme=tokyonight" alt="Profile Details" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=xravindrax&theme=dracula&utcOffset=5.5" alt="Productive Time (India, UTC+5:30)" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xravindrax&theme=dracula" alt="Profile Details" />
 </div>
 
 <div align="center">
-  <img src="https://streak-stats.demolab.com/?user=xravindrax&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
+  <img src="https://streak-stats.demolab.com/?user=xravindrax&theme=dracula&hide_border=true" alt="GitHub Streak" />
 </div>
 
 ### 🐍 Contribution Snake
@@ -82,17 +82,17 @@
 ### 🏆 GitHub Trophies
 
 <div align="center">
-  <img src="https://github-profile-trophies.vercel.app/?username=xravindrax&theme=tokyonight" alt="GitHub Trophies" />
+  <img src="https://github-profile-trophies.vercel.app/?username=xravindrax&theme=dracula" alt="GitHub Trophies" />
 </div>
 
 ### 📈 Contribution Activity
 
 <div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xravindrax&theme=tokyonight&hide_border=true&area=true" alt="Contribution Activity Graph" />
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=xravindrax&theme=dracula&hide_border=true&area=true" alt="Contribution Activity Graph" />
 </div>
 
 <div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=tokyonight" alt="Random Dev Quote" />
+  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" alt="Random Dev Quote" />
 </div>
 
 ---
